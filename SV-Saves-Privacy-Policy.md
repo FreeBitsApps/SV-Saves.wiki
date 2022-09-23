@@ -1,0 +1,1 @@
+No data is collected, transmitted, used, shared with us or any third party.
